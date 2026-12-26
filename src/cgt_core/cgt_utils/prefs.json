@@ -6,7 +6,7 @@
     "enum_detection_type":"POSE",
     "enum_stream_dim":"sd",
     "enum_stream_type":"0",
-    "min_detection_confidence":0.699999988079071,
+    "min_detection_confidence":0.5,
     "hand_model_complexity":1,
     "pose_model_complexity":1,
     "holistic_model_complexity":1,

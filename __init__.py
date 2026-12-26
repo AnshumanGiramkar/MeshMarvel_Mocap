@@ -18,8 +18,8 @@ Modifications Copyright (C) 2026 AnshumanGiramkar
 
 
 bl_info = {
-    "name":        "BlendArMocap",
-    "description": "Mediapipe and Freemocap animation transfer implementation for Blender 3.0+.",
+    "name":        "MeshMarvel MoCap",
+    "description": "Mediapipe and Freemocap animation transfer implementation for Blender 3.0+ (derived from BlendArMocap).",
     "author":      "cgtinker, AnshumanGiramkar",
     "version":     (1, 6, 1),
     "blender":     (3, 0, 0),

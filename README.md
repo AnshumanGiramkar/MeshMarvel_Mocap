@@ -1,12 +1,8 @@
-# BlendArMocap <br>
+# MeshMarvel MoCap <br>
 
-BlendArMocap is a tool preform markerless tracking within Blender using Google’s [Mediapipe](https://google.github.io/mediapipe/). The main goal of the add-on is to efficiently transfer the generated detection results to rigs.<br>
+MeshMarvel MoCap is a Blender add-on for markerless motion capture using Google’s [Mediapipe](https://google.github.io/mediapipe/), derived from [BlendArMocap](https://cgtinker.github.io/BlendArMocap/). The main goal of the add-on is to efficiently transfer the generated detection results to rigs.<br>
 
-For more information, please refer to the [documentation](https://cgtinker.github.io/BlendArMocap/).
-
-# Discontinued
-I cannot activly maintain BlendArMocap anymore, I may accept PR's and consider to transfer the ownership if someone plans to activly maintain it.
-
+For more information, please refer to the [BlendArMocap documentation](https://cgtinker.github.io/BlendArMocap/), on which this project is based.
 ### Features
 - Detection of [Mediapipe](https://google.github.io/mediapipe/) detection results in stream or video
     - Calculation of rotations for mediapipe data
@@ -21,6 +17,15 @@ Run Mediapipe within Blender to detect pose, hand, face or holistic features.
 BlendArMocap calculates rotation data based on the detection results at runtime to drive rigs.<br>
 
 **Caution:** Requires external dependencies which can be installed via the add-on preferences with elevated privileges.
+
+
+### Planned 3D Human Reconstruction pipelines
+
+Following the accompanying research paper, MeshMarvel MoCap is planned to combine motion capture with 3D human reconstruction:
+- **Body mesh (PIFuHD):** reconstructs a full body mesh from a single image. Intended to run with Blender 3.4 and Python 3.11.
+- **Face mesh (3DDFA v2):** reconstructs a face mesh using ONNX models.
+
+These pipelines are not implemented in this repository yet. The external models must be installed separately.
 
 
 ### Freemocap import

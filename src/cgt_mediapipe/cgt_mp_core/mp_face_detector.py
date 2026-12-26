@@ -6,7 +6,7 @@ from mediapipe.python.solutions.drawing_utils import DrawingSpec
 
 
 class FaceDetector(DetectorNode):
-    def __init__(self, stream, refine_face_landmarks: bool = False, min_detection_confidence: float = 0.7):
+    def __init__(self, stream, refine_face_landmarks: bool = False, min_detection_confidence: float = 0.5):
         DetectorNode.__init__(self, stream)
         self.solution = mp.solutions.face_mesh
         self.refine_face_landmarks = refine_face_landmarks

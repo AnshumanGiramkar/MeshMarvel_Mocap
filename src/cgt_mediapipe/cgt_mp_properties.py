@@ -45,7 +45,7 @@ class MP_PG_Properties(bpy.types.PropertyGroup):
                     "Default to 1.")
 
     min_detection_confidence: bpy.props.FloatProperty(
-        name="Min Tracking Confidence", default=0.5, min=0.0, max=1.0,
+        name="Detection Confidence", default=0.5, min=0.0, max=1.0,
         description="Minimum confidence value ([0.0, 1.0]) from the detection "
                     "model for the detection to be considered successful. Default to 0.5.")
     # endregion
@@ -98,7 +98,8 @@ class MP_PG_Properties(bpy.types.PropertyGroup):
 
     key_frame_step: bpy.props.IntProperty(
         name="Key Step",
-        description="Select keyframe step rate.",
+        description="Keyframe step rate. Recommended: 2-4 for Face, Hands and Pose; "
+                    "6-8 for Holistic. Default to 4.",
         min=1,
         max=12,
         default=4

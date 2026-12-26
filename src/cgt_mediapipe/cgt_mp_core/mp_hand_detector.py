@@ -7,7 +7,7 @@ from ...cgt_core.cgt_utils import cgt_timers
 
 
 class HandDetector(DetectorNode):
-    def __init__(self, stream, hand_model_complexity: int = 1, min_detection_confidence: float = .7):
+    def __init__(self, stream, hand_model_complexity: int = 1, min_detection_confidence: float = .5):
         DetectorNode.__init__(self, stream)
         self.solution = mp.solutions.hands
         self.hand_model_complexity = hand_model_complexity

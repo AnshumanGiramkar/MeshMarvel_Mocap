@@ -17,7 +17,7 @@ class JsonData(object):
                 elif isinstance(data, list):
                     self.__dict__.update((), **{"data": data})
                 else:
-                    assert TypeError
+                    raise TypeError(f"Unsupported JSON root type in {path}: {type(data).__name__}")
         else:
             self.__dict__.update((), **data)
 

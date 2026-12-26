@@ -7,7 +7,7 @@ ssl._create_default_https_context = ssl._create_unverified_context
 
 class HolisticDetector(mp_detector_node.DetectorNode):
     def __init__(self, stream, model_complexity: int = 1,
-                 min_detection_confidence: float = .7, refine_face_landmarks: bool = False):
+                 min_detection_confidence: float = .5, refine_face_landmarks: bool = False):
 
         self.solution = mp.solutions.holistic
         mp_detector_node.DetectorNode.__init__(self, stream)

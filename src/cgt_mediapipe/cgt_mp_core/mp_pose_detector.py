@@ -4,7 +4,7 @@ from . import cv_stream, mp_detector_node
 
 
 class PoseDetector(mp_detector_node.DetectorNode):
-    def __init__(self, stream, pose_model_complexity: int = 1, min_detection_confidence: float = 0.7):
+    def __init__(self, stream, pose_model_complexity: int = 1, min_detection_confidence: float = 0.5):
         mp_detector_node.DetectorNode.__init__(self, stream)
         self.pose_model_complexity = pose_model_complexity
         self.min_detection_confidence = min_detection_confidence

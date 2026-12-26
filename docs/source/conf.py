@@ -6,7 +6,7 @@
 # -- Project information -----------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#project-information
 
-project = 'BlendArMocap'
+project = 'MeshMarvel MoCap'
 copyright = '2023, cgtinker; modifications 2026, AnshumanGiramkar'
 author = 'cgtinker, AnshumanGiramkar'
 release = '0.0.1'
