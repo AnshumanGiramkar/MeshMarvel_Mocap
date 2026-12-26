@@ -14,7 +14,7 @@ For more information, please refer to the [BlendArMocap documentation](https://c
 ### Mediapipe Detection
 
 Run Mediapipe within Blender to detect pose, hand, face or holistic features.
-BlendArMocap calculates rotation data based on the detection results at runtime to drive rigs.<br>
+MeshMarvel MoCap calculates rotation data based on the detection results at runtime to drive rigs.<br>
 
 **Caution:** Requires external dependencies which can be installed via the add-on preferences with elevated privileges.
 
@@ -30,7 +30,7 @@ These pipelines are not implemented in this repository yet. The external models 
 
 ### Freemocap import
 
-[Freemocap](https://freemocap.org) session data can be saved in a `session folder` which then can be imported using BlendArMocap.
+[Freemocap](https://freemocap.org) session data can be saved in a `session folder` which then can be imported using MeshMarvel MoCap.
 To import session data to blender, set the path to the session directory and press the import button.
 
 
@@ -50,7 +50,7 @@ driver_object: generated driver based on instructions
 target_object: copies values from driver_object via constraints
 ````
 
-If you happen to create a configuration to support another rig, feel free to send it to me for sharing via hello@cgtinker.com.<br>
+If you happen to create a configuration to support another rig, feel free to send it to the original author, Denys Hsu (cgtinker), via hello@cgtinker.com for sharing.<br>
 
 
 # License
@@ -72,6 +72,6 @@ Modifications Copyright (C) 2026 AnshumanGiramkar
 
 
 <br><br>
-For tutorials regarding my tools may check out my [YouTube-Channel](https://www.youtube.com/user/MrSerAdos).
-If you want to support me you can become a [Patreon](https://www.patreon.com/cgtinker).
+For tutorials regarding the original BlendArMocap tools, the original author, Denys Hsu (cgtinker), has a [YouTube-Channel](https://www.youtube.com/user/MrSerAdos).
+To support the original author, you can become a [Patreon](https://www.patreon.com/cgtinker).
 
