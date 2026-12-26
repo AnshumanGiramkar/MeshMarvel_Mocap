@@ -28,6 +28,16 @@ Following the accompanying research paper, MeshMarvel MoCap is planned to combin
 These pipelines are not implemented in this repository yet. The external models must be installed separately.
 
 
+### Changes in MeshMarvel MoCap
+
+We forked BlendArMocap to build MeshMarvel MoCap on top of its Mediapipe detection and rig transfer work. Our changes so far:
+- **Renamed the add-on** to MeshMarvel MoCap in the Blender add-on info, the internal add-on name and the documentation project title.
+- **Aligned detection defaults with our research paper:** the pose detector's default minimum detection confidence is now 0.5 (previously 0.7), and the add-on preferences default was updated to match.
+- **Clarified UI labels:** the confidence property is labelled "Detection Confidence" (it was "Min Tracking Confidence"), and the key step property description now gives recommended values per detection type.
+- **Fixed a JSON loading bug:** unsupported JSON root types previously hit `assert TypeError`, which never raised. They now raise a `TypeError` that names the file and type.
+- **Attribution:** the original author, Denys Hsu (cgtinker), is credited throughout this project, and BlendArMocap remains the basis for the detection and transfer code.
+
+
 ### Freemocap import
 
 [Freemocap](https://freemocap.org) session data can be saved in a `session folder` which then can be imported using MeshMarvel MoCap.
